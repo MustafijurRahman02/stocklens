@@ -1,3 +1,6 @@
+# Flask Backend Server
+# Author: sakshi-rai18
+# Description: REST API endpoints for stock market analysis
 """
 app.py — Flask web server for Stock Market Analysis System
 """
