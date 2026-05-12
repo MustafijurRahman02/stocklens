@@ -1,3 +1,6 @@
+# Visualization Module
+# Author: Utsav555-bot
+# Description: Dark theme matplotlib charts for stock analysis
 """
 visualization.py
 Produces all charts for the stock analysis project.
