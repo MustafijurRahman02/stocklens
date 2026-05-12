@@ -2,7 +2,9 @@
 ml_model.py
 Applies Linear Regression to predict future stock closing prices.
 """
-
+# ML Model Module
+# Author: aman-1507
+# Description: Linear Regression with lag features for stock price prediction
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression
